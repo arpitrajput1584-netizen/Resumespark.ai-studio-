@@ -1,0 +1,6 @@
+{
+  "name": "ResumeSpark",
+  "description": "Turn your experience into a polished, ATS-friendly resume with truthful AI bullet rewriting, job keyword matching, and clean PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

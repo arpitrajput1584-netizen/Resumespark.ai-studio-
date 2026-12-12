@@ -1,0 +1,17 @@
+DATA SAFETY & PRIVACY DECLARATION FOR RESUMESPARK
+
+1. Data Types Collected:
+- Personal Info: Name and email address (collected during account sign-up and password reset).
+- User Content: Resume data (work history, company names, job titles, education, skills, and contact info).
+- App Activity & Usage: Basic visit counts and monthly generation/scan usage counters to enforce plan limits.
+
+2. Purpose of Collection:
+- Account authentication, password recovery, and secure storage of your resume versions across sessions.
+- AI-assisted resume text improvement and job description keyword comparison.
+
+3. Data Sharing with Third Parties:
+- AI Service Provider (Google Gemini API): Resume text and target job titles are transmitted securely in transit to generate improved resume wording and keyword analysis. Data is processed in accordance with enterprise data protection standards and is not used to train public models.
+- Payment Processor (Stripe): Billing and subscription processing. ResumeSpark never collects or stores credit card details.
+
+4. Data Deletion:
+- Users can permanently delete their account and all associated saved resumes at any time using the "Delete my account" option in the account settings. Deletion immediately removes all user records and saved resume documents from our database.

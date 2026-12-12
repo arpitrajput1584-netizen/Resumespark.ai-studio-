@@ -1,0 +1,15 @@
+SHORT DESCRIPTION (Under 80 characters):
+Turn your experience into an ATS-friendly resume with truthful AI rewrites.
+
+FULL DESCRIPTION (Under 4,000 characters):
+ResumeSpark helps job seekers transform rough work history notes and experiences into polished, professional, ATS-friendly resumes. 
+
+Modern hiring teams and applicant tracking systems (ATS) use automated screening to evaluate resumes before they are ever read by a human. ResumeSpark guides you through structuring your skills, work history, and education into a clean, professional one-column layout.
+
+Key Features:
+- Truthful AI Rewrites: Strengthens your bullet points with action verbs and formatting without inventing fake numbers or misleading metrics. Instead, clean placeholders like [X%] are suggested for you to fill in your actual achievements.
+- Job Match Analysis: Paste any job posting to instantly identify missing keywords, technical skills, and tailored suggestions.
+- Section Editing & PDF Export: Edit any part of your resume inline, copy text to your clipboard, and export a clean, formatted PDF designed to pass automated scanning systems.
+- Secure Saved Library: Keep multiple versions of your resume saved securely to your account so you can tailor your application for every role.
+
+ResumeSpark is designed for clear communication, honest experience, and helping you land more interviews.
